@@ -125,34 +125,34 @@ export default function GeographyDashboard() {
         <KPICard
           title="Total Transactions"
           value={totalTransactions.toLocaleString()}
-          change={8.2}
+          change="+8.2% vs last month"
           changeType="positive"
           icon={Globe}
-          variant="primary"
+          gradient="primary"
         />
         <KPICard
           title="Total Amount"
           value={formatCurrency(totalAmount)}
-          change={12.5}
+          change="+12.5% vs last month"
           changeType="positive"
           icon={TrendingUp}
-          variant="accent"
+          gradient="accent"
         />
         <KPICard
           title="Active Countries"
           value={activeCountries.toString()}
-          change={2}
+          change="+2 new countries"
           changeType="positive"
           icon={MapPin}
-          variant="success"
+          gradient="success"
         />
         <KPICard
           title="High Risk Regions"
           value={highRiskRegions.toString()}
-          change={-1}
-          changeType="negative"
+          change="-1 region improved"
+          changeType="positive"
           icon={AlertCircle}
-          variant="danger"
+          gradient="danger"
         />
       </div>
 
