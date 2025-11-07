@@ -1,0 +1,11 @@
+je_id,je_line_id,date,period,amount_dr,amount_cr,account_id,account_name,cost_center,doc_text,user_id,source_system,approved_by,posting_time
+JE-2025-1234,1,2025-11-06,2025-11,100000,0,4000,Revenue - Sales,CC-001,Monthly revenue accrual,jsmith,Manual,mjohnson,2025-11-06 23:45:00
+JE-2025-1234,2,2025-11-06,2025-11,0,100000,1200,Accounts Receivable,CC-001,Monthly revenue accrual,jsmith,Manual,mjohnson,2025-11-06 23:45:00
+JE-2025-1189,1,2025-11-05,2025-11,50000,0,5100,Marketing Expense,CC-002,Campaign costs,mjohnson,Manual,mjohnson,2025-11-05 18:30:00
+JE-2025-1189,2,2025-11-05,2025-11,0,50000,2100,Accounts Payable,CC-002,Campaign costs,mjohnson,Manual,mjohnson,2025-11-05 18:30:00
+JE-2025-1156,1,2025-11-04,2025-11,75000,0,5300,Consulting Fees,CC-003,External consultant,alee,Manual,dchen,2025-11-04 22:15:00
+JE-2025-1156,2,2025-11-04,2025-11,0,75000,2100,Accounts Payable,CC-003,External consultant,alee,Manual,dchen,2025-11-04 22:15:00
+JE-2025-1098,1,2025-11-03,2025-11,200000,0,1500,Fixed Assets,CC-001,Equipment purchase,dchen,Manual,mjohnson,2025-11-03 15:30:00
+JE-2025-1098,2,2025-11-03,2025-11,0,200000,1000,Cash,CC-001,Equipment purchase,dchen,Manual,mjohnson,2025-11-03 15:30:00
+JE-2025-1045,1,2025-11-02,2025-11,88888,0,5900,Misc Expense,CC-004,Various costs,ssmith,System,NULL,2025-11-02 09:45:00
+JE-2025-1045,2,2025-11-02,2025-11,0,88888,1000,Cash,CC-004,Various costs,ssmith,System,NULL,2025-11-02 09:45:00

@@ -1,0 +1,13 @@
+account_id,account_name,account_type
+1000,Cash,Asset
+1200,Accounts Receivable,Asset
+1500,Fixed Assets,Asset
+2100,Accounts Payable,Liability
+2500,Accrued Expenses,Liability
+3000,Common Stock,Equity
+4000,Revenue - Sales,Revenue
+4100,Revenue - Services,Revenue
+5100,Marketing Expense,Expense
+5200,Payroll Expense,Expense
+5300,Consulting Fees,Expense
+5900,Misc Expense,Expense
